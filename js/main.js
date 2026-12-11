@@ -1,4 +1,4 @@
-/* Scroll reveal, sticky nav, progress bar, year. Small and dependency free. */
+/* Scroll reveal, sticky nav, progress bar, active section link, year. No dependencies. */
 (function () {
   "use strict";
 
@@ -16,7 +16,7 @@
           io.unobserve(entry.target);
         }
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.1 });
 
     items.forEach(function (el) { io.observe(el); });
 
@@ -50,6 +50,25 @@
     }
   }, { passive: true });
   onScroll();
+
+  /* --- active section in the nav --- */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".nav__links a[href^='#']"));
+  var sections = links.map(function (a) {
+    return document.querySelector(a.getAttribute("href"));
+  });
+
+  if ("IntersectionObserver" in window) {
+    var navIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a, i) {
+          a.classList.toggle("is-active", sections[i] === entry.target);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+
+    sections.forEach(function (s) { if (s) navIO.observe(s); });
+  }
 
   /* --- year --- */
   var year = document.getElementById("year");
