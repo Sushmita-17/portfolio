@@ -1,0 +1,5 @@
+# Review screenshots, not part of the site
+shots/
+
+# Build output for the deploy
+dist/
