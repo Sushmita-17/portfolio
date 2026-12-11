@@ -14,9 +14,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download the portrait and the CV
         run: |
+          set -euo pipefail
           mkdir -p assets
-          curl -fsSL -o assets/portrait.webp https://sushmita-adhikari-portfolio-0mjsg7.freebuff.site/assets/portrait.webp
-          curl -fsSL -o assets/Sushmita-Adhikari-CV.pdf https://sushmita-adhikari-portfolio-0mjsg7.freebuff.site/assets/Sushmita-Adhikari-CV.pdf
+          fetch() {
+            for i in 1 2 3 4 5 6; do
+              if curl -fsSL -o "$2" "$1"; then return 0; fi
+              echo "retry $i for $1"; sleep 10
+            done
+            return 1
+          }
+          base=https://sushmita-adhikari-portfolio-0mjsg7.freebuff.site
+          fetch "$base/assets/portrait.webp" assets/portrait.webp
+          fetch "$base/assets/Sushmita-Adhikari-CV.pdf" assets/Sushmita-Adhikari-CV.pdf
           ls -l assets
       - name: Commit the files
         run: |
