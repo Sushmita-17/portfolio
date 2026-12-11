@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sushmita Adhikari — AI & Data Engineer</title>
+  <meta name="description" content="Portfolio of Sushmita Adhikari, an AI and data engineer. RAG systems, analytics, and full-stack products built with Python, FastAPI and React." />
+  <meta name="theme-color" content="#08090b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090b'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23a6f5c8' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__mark" href="#top" aria-label="Home">
+      <span class="mark-dot"></span>
+      <span>Sushmita Adhikari</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ───────────────────────── HERO ───────────────────────── -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <p class="eyebrow reveal">
+          <span class="pulse"></span> AI &amp; Data Engineer · Open to work
+        </p>
+
+        <h1 class="hero__title">
+          <span class="line reveal">Sushmita</span>
+          <span class="line reveal" style="--d:.08s">Adhikari<span class="dot-accent">.</span></span>
+        </h1>
+
+        <div class="hero__row">
+          <div class="hero__text">
+            <p class="lede reveal" style="--d:.16s">
+              I build the part between <em>raw data</em> and a product people can use:
+              retrieval systems, analytics, and web apps that stay fast under real load.
+            </p>
+            <div class="hero__actions reveal" style="--d:.24s">
+              <a class="btn btn--solid" href="#work">
+                Selected work <span class="arrow">↓</span>
+              </a>
+              <a class="btn btn--ghost" href="assets/Sushmita-Adhikari-CV.pdf" download="Sushmita-Adhikari-CV.pdf">
+                Download CV <span class="arrow">↓</span>
+              </a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/sushmita-adhikari-85617a317/" target="_blank" rel="noreferrer">
+                LinkedIn <span class="arrow">↗</span>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/Sushmita-17" target="_blank" rel="noreferrer">
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero__card reveal" style="--d:.3s" aria-label="Profile">
+            <div class="hero__portrait">
+              <img src="assets/portrait.webp" alt="Anime-style illustration of Sushmita" width="480" height="646" />
+            </div>
+            <div class="hero__card-body">
+              <p class="mono-label">Currently</p>
+              <p>Designing retrieval pipelines with FastAPI, Qdrant and OpenAI-compatible models.</p>
+              <div class="chips">
+                <span>Python</span><span>FastAPI</span><span>Qdrant</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Python</span><i>·</i><span>FastAPI</span><i>·</i><span>PySpark</span><i>·</i><span>Pandas</span><i>·</i>
+          <span>Streamlit</span><i>·</i><span>React</span><i>·</i><span>Tailwind</span><i>·</i><span>PostgreSQL</span><i>·</i>
+          <span>Supabase</span><i>·</i><span>Docker</span><i>·</i><span>Qdrant</span><i>·</i><span>Redis</span><i>·</i><span>Gemini</span><i>·</i>
+          <span>Python</span><i>·</i><span>FastAPI</span><i>·</i><span>PySpark</span><i>·</i><span>Pandas</span><i>·</i>
+          <span>Streamlit</span><i>·</i><span>React</span><i>·</i><span>Tailwind</span><i>·</i><span>PostgreSQL</span><i>·</i>
+          <span>Supabase</span><i>·</i><span>Docker</span><i>·</i><span>Qdrant</span><i>·</i><span>Redis</span><i>·</i><span>Gemini</span><i>·</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── WORK ───────────────────────── -->
+    <section class="section" id="work">
+      <div class="section__head">
+        <p class="mono-label reveal">01 — Selected work</p>
+        <h2 class="section__title reveal">
+          Six things I built,<br /><em>and what they solve.</em>
+        </h2>
+      </div>
+
+      <div class="work-grid">
+        <!-- 1 -->
+        <article class="card card--wide reveal">
+          <a class="card__media media--sara" href="https://sara-website-delta.vercel.app" target="_blank" rel="noreferrer" aria-label="Open Sara Worldwide live site">
+            <span class="media__glyph">SW</span>
+            <span class="media__tag">Live</span>
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <span class="index">01</span>
+              <span class="year">2026</span>
+            </div>
+            <h3>Sara Worldwide — AI storefront</h3>
+            <p>
+              A complete e-commerce platform for a real company: product catalog with filters,
+              cart, JWT auth with Google sign-in, and a Gemini-powered assistant that answers
+              product questions in the chat. Deployed and in use.
+            </p>
+            <ul class="tags">
+              <li>FastAPI</li><li>MySQL</li><li>Gemini</li><li>Docker</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://sara-website-delta.vercel.app" target="_blank" rel="noreferrer">Live site ↗</a>
+              <a href="https://github.com/Sushmita-17/Sara-Website" target="_blank" rel="noreferrer">Code ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="card card--wide reveal">
+          <a class="card__media media--jhyaap" href="https://github.com/Sushmita-17/Jhyaap" target="_blank" rel="noreferrer" aria-label="Open the Jhyaap repository">
+            <span class="media__glyph">J</span>
+            <span class="media__tag">3 apps · 1 backend</span>
+          </a>
+          <div class="card__body">
+            <div class="card__top">
+              <span class="index">02</span>
+              <span class="year">2026</span>
+            </div>
+            <h3>Jhyaap Station — delivery platform</h3>
+            <p>
+              A delivery system for a liquor store, split into three frontends on one API:
+              a customer storefront with live delivery map and chatbot, an admin panel for
+              products, orders and riders, and a rider app that follows each trip.
+            </p>
+            <ul class="tags">
+              <li>React</li><li>Vite</li><li>Tailwind</li><li>FastAPI</li><li>Supabase</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/Sushmita-17/Jhyaap" target="_blank" rel="noreferrer">Code ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="card reveal">
+          <div class="card__media media--rag" aria-hidden="true">
+            <span class="media__glyph">R</span>
+            <span class="media__tag">Retrieval</span>
+          </div>
+          <div class="card__body">
+            <div class="card__top"><span class="index">03</span><span class="year">2026</span></div>
+            <h3>Palm Mind — RAG backend</h3>
+            <p>
+              Upload a PDF, ask a question, get an answer grounded in the document.
+              Text is extracted, chunked and embedded into Qdrant, chat history lives in
+              Redis, and a booking flow asks for missing details before it saves the request.
+            </p>
+            <ul class="tags">
+              <li>Qdrant</li><li>Redis</li><li>SQLAlchemy</li><li>OpenAI-compatible</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/Sushmita-17/palm-mind-rag-backend" target="_blank" rel="noreferrer">Code ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="card reveal">
+          <div class="card__media media--scm" aria-hidden="true">
+            <span class="media__glyph">SC</span>
+            <span class="media__tag">Full stack</span>
+          </div>
+          <div class="card__body">
+            <div class="card__top"><span class="index">04</span><span class="year">2025</span></div>
+            <h3>Supply Chain Management</h3>
+            <p>
+              An operations app that covers inventory, suppliers, purchase and sales orders,
+              shipments on a map, invoices and payments. Finance analysis and a chat assistant
+              run on a local Ollama model, so the data never leaves the machine.
+            </p>
+            <ul class="tags">
+              <li>Flask</li><li>React</li><li>Material UI</li><li>Chart.js</li><li>Leaflet</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/Sushmita-17/supplychainproject" target="_blank" rel="noreferrer">Code ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="card reveal">
+          <div class="card__media media--grocery" aria-hidden="true">
+            <span class="media__glyph">GM</span>
+            <span class="media__tag">Web app</span>
+          </div>
+          <div class="card__body">
+            <div class="card__top"><span class="index">05</span><span class="year">2025</span></div>
+            <h3>Grocery Management System</h3>
+            <p>
+              A storefront and stock system for a grocery business: product listings,
+              basket flow and order handling, built with plain HTML, CSS and JavaScript
+              so it loads fast and runs anywhere.
+            </p>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/Sushmita-17/e-commerce-website" target="_blank" rel="noreferrer">Code ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="card reveal">
+          <div class="card__media media--data" aria-hidden="true">
+            <span class="media__glyph">DA</span>
+            <span class="media__tag">Data</span>
+          </div>
+          <div class="card__body">
+            <div class="card__top"><span class="index">06</span><span class="year">2025</span></div>
+            <h3>Analytics, EDA &amp; big data</h3>
+            <p>
+              Notebook work that finds the story in a dataset: cleaning, feature checks,
+              visual exploration, then a Streamlit app so other people can use the result
+              without opening a notebook. Plus PySpark work on large inputs.
+            </p>
+            <ul class="tags">
+              <li>Pandas</li><li>PySpark</li><li>Streamlit</li><li>Jupyter</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/Sushmita-17/Data-Analysis" target="_blank" rel="noreferrer">Code ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <a class="more reveal" href="https://github.com/Sushmita-17?tab=repositories" target="_blank" rel="noreferrer">
+        All 16 repositories on GitHub <span class="arrow">↗</span>
+      </a>
+    </section>
+
+    <!-- ───────────────────────── ABOUT ───────────────────────── -->
+    <section class="section section--about" id="about">
+      <div class="section__head">
+        <p class="mono-label reveal">02 — About</p>
+        <h2 class="section__title reveal">
+          I like the moment a messy file<br /><em>becomes a working system.</em>
+        </h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I am an AI and data engineer. My work starts with a question — what should this
+            product let a person do? — and ends with something deployed that answers it.
+          </p>
+          <p>
+            Most of my projects mix three layers. Python and notebooks for the data.
+            FastAPI or Flask for the logic and the API. React or plain HTML for the screen.
+            Along the way I add retrieval, embeddings, or a local model when it makes the
+            product better, not just newer.
+          </p>
+          <p>
+            I care about clean structure, honest error handling, and code another person
+            can pick up. Every project in this page has a README that runs.
+          </p>
+        </div>
+
+        <dl class="stats reveal">
+          <div><dt>16</dt><dd>public repositories</dd></div>
+          <div><dt>6</dt><dd>featured projects</dd></div>
+          <div><dt>5+</dt><dd>languages shipped</dd></div>
+          <div><dt>2024</dt><dd>building in public since</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── STACK ───────────────────────── -->
+    <section class="section" id="stack">
+      <div class="section__head">
+        <p class="mono-label reveal">03 — Capabilities</p>
+        <h2 class="section__title reveal">The tools I reach for.</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack reveal">
+          <p class="stack__num">/ 01</p>
+          <h3>AI &amp; retrieval</h3>
+          <p>RAG pipelines, chunking, embeddings, vector search, prompt design, guardrails.</p>
+          <ul><li>Qdrant</li><li>Gemini</li><li>OpenAI-compatible APIs</li><li>Ollama</li></ul>
+        </div>
+        <div class="stack reveal">
+          <p class="stack__num">/ 02</p>
+          <h3>Data</h3>
+          <p>Cleaning, exploration, visual analysis, and pipelines that handle real volume.</p>
+          <ul><li>Python</li><li>Pandas</li><li>PySpark</li><li>Jupyter</li><li>Streamlit</li></ul>
+        </div>
+        <div class="stack reveal">
+          <p class="stack__num">/ 03</p>
+          <h3>Backend</h3>
+          <p>APIs with clear routes, typed schemas, tests, and containers that start clean.</p>
+          <ul><li>FastAPI</li><li>Flask</li><li>SQLAlchemy</li><li>MySQL</li><li>PostgreSQL</li></ul>
+        </div>
+        <div class="stack reveal">
+          <p class="stack__num">/ 04</p>
+          <h3>Frontend</h3>
+          <p>Interfaces that stay quick: small payloads, clear hierarchy, no wasted motion.</p>
+          <ul><li>React</li><li>Vite</li><li>Tailwind</li><li>Chart.js</li><li>Leaflet</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── APPROACH ───────────────────────── -->
+    <section class="section section--approach">
+      <div class="section__head">
+        <p class="mono-label reveal">04 — Approach</p>
+        <h2 class="section__title reveal">How the work goes.</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal">
+          <span class="step-num">01</span>
+          <h3>Find the real problem</h3>
+          <p>Talk to the person who will use it. Write the flow down. Cut what does not serve it.</p>
+        </li>
+        <li class="reveal">
+          <span class="step-num">02</span>
+          <h3>Build the thin version</h3>
+          <p>One path that works end to end, with real data, before any polish or extra screens.</p>
+        </li>
+        <li class="reveal">
+          <span class="step-num">03</span>
+          <h3>Make it hold</h3>
+          <p>Add error handling, tests and docs. Measure it. Then improve the part that hurts.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ───────────────────────── CONTACT ───────────────────────── -->
+    <section class="contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <p class="mono-label reveal">05 — Contact</p>
+      <h2 class="contact__title reveal">
+        Have a problem worth<br /><em>building for?</em>
+      </h2>
+      <p class="contact__sub reveal">
+        I am open to AI and data engineering roles, and to freelance projects in
+        Python, retrieval and full-stack web.
+      </p>
+      <div class="contact__actions reveal">
+        <a class="btn btn--solid" href="mailto:adhikarisusmita812@gmail.com">adhikarisusmita812@gmail.com</a>
+        <a class="btn btn--ghost" href="assets/Sushmita-Adhikari-CV.pdf" download="Sushmita-Adhikari-CV.pdf">Download CV ↓</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/sushmita-adhikari-85617a317/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a class="btn btn--ghost" href="https://github.com/Sushmita-17" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Sushmita Adhikari</p>
+    <div class="footer__links">
+      <a href="mailto:adhikarisusmita812@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/sushmita-adhikari-85617a317/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://github.com/Sushmita-17" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
